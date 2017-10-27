@@ -1,3 +1,7 @@
+# モデル構造
+
+![erd_pdf__1_page_](https://user-images.githubusercontent.com/2284908/32098400-87cafe0e-bb47-11e7-8248-aa7585697659.png)
+
 # 1. Crawler
 
 ## 収集
